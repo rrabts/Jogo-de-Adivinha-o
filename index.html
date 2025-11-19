@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Advinhação</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="scripts.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Adivinhe o número</h1>
+        <h3>Um jogo de adivinhação e lógica</h3>
+    </header>
+
+    <div id="inicializarJogo">
+    <button onclick = "comecarJogo()" id="btn">Veja as regras e comece a jogar.</button>
+    <p id="regrasJogo"></p>
+    </div>
+
+
+    <main>
+        <section class="entradaUsuario">
+            <label for="palpite">Faça seu palpite: </label>
+            <input type="number" id="palpite" placeholder="1 - 100" min="1" max="100">
+            <button onclick="compararNumeros()" id="btnPalpite"> Tentar </button>
+    
+        </section>
+    </main>
+
+   <footer>
+        <p>Desenvolvido por Roberto Ramires &copy; 2025</p>
+        <a href="https://www.linkedin.com/in/roberto-ramires-91489119a" target="_blank">LinkedIn</a>
+        <a href="https://github.com/rrabts" target="_blank">GitHub</a>
+    </footer>
+    
+
+    
+</body>
+</html>
